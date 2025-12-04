@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h2>Contact Me</h2>
+  <p id="successMessage"></p>
+
+  <form id="contactForm">
+    
+    <div class="input">
+      <input id="nama" placeholder="Masukkan nama">
+      <p class="error-text" id="errorNama"></p>
+    </div>
+
+    <div class="input">
+      <input id="email" placeholder="Masukkan email">
+      <p class="error-text" id="errorEmail"></p>
+    </div>
+
+    <div class="input">
+      <textarea id="pesan" placeholder="Masukkan pesan"></textarea>
+      <p class="error-text" id="errorPesan"></p>
+    </div>
+
+    <button type="submit">Kirim</button>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>
